@@ -1,0 +1,47 @@
+SymPad Source-Available License (Non-Commercial / No-Redistribution)
+Copyright (c) 2026 <Your Name / GitHub Handle>
+
+本ライセンスは、ソースコードを公開する「ソース公開型（Source-Available）」ライセンスです。
+（※商用利用および再配布を制限しているため、OSI定義のオープンソースライセンスとは異なります）
+
+【許可されること / Permitted Uses】
+1. ソースコードの閲覧および個人での非商用利用（ご自身の端末での実行）。
+2. 個人利用の範囲内でのソースコードの改変・カスタマイズ。
+3. 公式リポジトリへのバグ報告（Issue）や改善提案（Pull Request）の提出、およびその目的または個人利用に限定した GitHub 上での Fork。
+
+【禁止されること / Prohibited Uses】
+1. 商用利用：本ソフトウェアまたはその改変物を、営利目的（有料販売、広告収益化アプリへの組み込み、有料サービスでの提供等）で使用すること。
+2. 再配布：本ソフトウェアの全部または一部（改変の有無を問わず、ソースコード・実行ファイル・Webホスティング等を含む）を、第三者へ再配布・転載・公開すること（公式リポジトリへの Pull Request 送信および個人利用に限定した GitHub Fork を除く）。
+3. 自作発言：著作権表示を削除・改変すること、または本ソフトウェアを自身の制作物であるかのように偽ること。
+
+【著作権表示 / Attribution】
+個人利用の範囲で改変・複製を行う場合でも、上記の著作権表示および本ライセンス全文を保持してください。
+
+【免責事項 / Disclaimer of Warranty and Limitation of Liability】
+本ソフトウェアは「現状のまま（AS IS）」提供され、明示・黙示を問わず一切の保証（動作保証、特定目的への適合性、権利非侵害等を含む）を行いません。本ソフトウェアの使用、改変、または使用不能により生じたいかなる損害・トラブル・不利益（ゲームアカウントへの措置等を含む）についても、制作者は一切の責任を負いません。
+
+------------------------------------------------------------------------
+English Summary (For Reference)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to view,
+use, and modify the Software strictly for personal, non-commercial purposes,
+subject to the following conditions:
+
+1. No Commercial Use: You may not use the Software or any modified version for
+   commercial purposes.
+2. No Redistribution: You may not redistribute, republish, sublicense, sell, or
+   host copies of the Software (in original or modified form) to third parties,
+   except via standard GitHub forks solely for personal use or submitting Pull
+   Requests to the official repository.
+3. Attribution: The above copyright notice and this permission notice shall be
+   included in all copies or substantial portions of the Software. You must not
+   claim the Software as your own original work.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
